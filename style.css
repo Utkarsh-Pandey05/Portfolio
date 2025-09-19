@@ -1,0 +1,188 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: #181f2a;
+    color: #e6eaf3;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* Home Section Layout */
+.home-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+}
+.profile-photo {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #7bb6ff;
+    background: #232b3a;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    margin-bottom: 0.5rem;
+}
+.home-info h1 {
+    font-size: 2.5rem;
+    color: #7bb6ff;
+    margin-bottom: 0.3rem;
+}
+.home-info h2 {
+    font-size: 1.3rem;
+    color: #b3c7e6;
+    margin-bottom: 1.2rem;
+    font-weight: 400;
+}
+.home-info p {
+    font-size: 1.1rem;
+    color: #b3c7e6;
+}
+
+header {
+    background: #232b3a;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 1.2rem 0;
+    gap: 2rem;
+}
+nav a {
+    text-decoration: none;
+    color: #b3c7e6;
+    font-weight: 500;
+    font-size: 1.1rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+}
+nav a.active, nav a:hover {
+    background: #2a3950;
+    color: #fff;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2.5rem 1rem 2rem 1rem;
+}
+
+section {
+    background: #232b3a;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+    padding: 2.5rem 2rem;
+    max-width: 500px;
+    width: 100%;
+}
+/* Home and Section Headings */
+.home-intro h1 {
+    font-size: 2.5rem;
+    color: #7bb6ff;
+    margin-bottom: 0.5rem;
+}
+.home-intro h2 {
+    font-size: 1.3rem;
+    color: #b3c7e6;
+    margin-bottom: 1.2rem;
+    font-weight: 400;
+}
+.home-intro p {
+    font-size: 1.1rem;
+    color: #b3c7e6;
+}
+/* About, Skills, Contact Headings */
+.about-section h1,
+.skills-section h1,
+.contact-section h1 {
+    font-size: 2rem;
+    color: #7bb6ff;
+    margin-bottom: 1.2rem;
+}
+/* Skills List */
+.skills-list {
+    list-style: disc inside;
+    color: #b3c7e6;
+    font-size: 1.1rem;
+    margin-left: 1rem;
+    margin-top: 0.5rem;
+}
+.skills-list li {
+    margin-bottom: 0.5rem;
+}
+/* Contact List */
+.contact-list {
+    list-style: none;
+    font-size: 1.1rem;
+    color: #b3c7e6;
+}
+.contact-list li {
+    margin-bottom: 0.8rem;
+}
+/* Contact Links */
+.contact-list a {
+    color: #7bb6ff;
+    text-decoration: underline;
+    word-break: break-all;
+}
+footer {
+    text-align: center;
+    padding: 1.2rem 0 0.7rem 0;
+    background: #232b3a;
+    color: #7bb6ff;
+    font-size: 0.98rem;
+    margin-top: auto;
+    border-top: 1px solid #2a3950;
+}
+/* Profile Photo Styling */
+.profile-photo {
+    display: block;
+    margin: 0 auto 1.5rem auto;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #7bb6ff;
+    background: #232b3a;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav ul {
+        gap: 1rem;
+        font-size: 1rem;
+    }
+    section {
+        padding: 1.5rem 0.7rem;
+        max-width: 98vw;
+    }
+    main {
+        padding: 1.2rem 0.2rem 1.2rem 0.2rem;
+    }
+    .home-intro h1 {
+        font-size: 2rem;
+    }
+    .about-section h1,
+    .skills-section h1,
+    .contact-section h1 {
+        font-size: 1.3rem;
+    }
+    .profile-photo {
+        width: 80px;
+        height: 80px;
+    }
+}
